@@ -1,0 +1,8 @@
+# 运行时数据（各自机器上的素材与状态），不进仓库
+node_modules/
+backgrounds-custom/
+stickers-custom/
+hero-custom/
+*.tmp
+.DS_Store
+*.log

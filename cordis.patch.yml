@@ -1,0 +1,5 @@
+# 爱莉希雅主题 bundle patch：把本包插入 profile 的插件树。
+# 安装：dsh plugin --profile desktop add github:FrancisSaber/dsh-elysia-theme
+- insert:
+    - id: ui-elysia-theme
+      name: dsh-elysia-theme
